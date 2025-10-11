@@ -3,16 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research Repository</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Research Paper Repository</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Research Repository</h1>
-    <input type="text" id="searchInput" placeholder="Search papers...">
-    <button id="searchBtn">Search</button>
-    <div id="results"></div>
-  </div>
+  <header>
+    <h1>Research Paper Repository</h1>
+  </header>
+
+  <main>
+    <!-- Add new paper -->
+    <section id="add-paper" class="card">
+      <h2>Add Paper</h2>
+      <input type="text" id="title" placeholder="Title">
+      <input type="text" id="author" placeholder="Author">
+      <textarea id="abstract" placeholder="Abstract"></textarea>
+      <button onclick="addPaper()">Add Paper</button>
+    </section>
+
+    <!-- Search papers -->
+    <section id="search-paper" class="card">
+      <h2>Search Papers</h2>
+      <input type="text" id="search" placeholder="Search by title or author" onkeyup="searchPapers()">
+    </section>
+
+    <!-- List of papers -->
+    <section id="papers-list">
+      <h2>All Papers</h2>
+      <div id="papers" class="papers-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Research Repository</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
